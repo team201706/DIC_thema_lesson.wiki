@@ -1,0 +1,2 @@
+・BootstrapをBlogのCRUD
+・ユーザ名をブログ上に関連づけして表示
