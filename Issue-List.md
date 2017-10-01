@@ -13,4 +13,5 @@
 |Issue#7|新規と編集のコントローラのBootstrap化|済|
 |Issue#8|新規と編集と一覧の表示位置調整||
 |Issue#9|TOPからブログ一覧へのアクセスリンクの設定||
+|Issue#10|heroku環境への設定、Push||
 |Issue#X|||
